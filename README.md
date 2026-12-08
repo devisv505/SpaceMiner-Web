@@ -1,10 +1,11 @@
 # Space Miner: Orbital Claim, the website
 
-One static page for the game, made for GitHub Pages. There is no build step: what is in this folder is what gets
-served.
+One static page for the game, served by GitHub Pages at https://spaceminergame.com/. There is no build step: what is
+in this folder is what gets served.
 
 ```
 index.html            the page
+CNAME                 the site's domain, for GitHub Pages (written by its settings page)
 assets/css/site.css   its look (the game's HUD colours and typefaces)
 assets/js/site.js     looping clips, the screenshot and trailer viewer, entrances
 assets/img            logo, screenshots, posters, icons, the sharing card
@@ -23,17 +24,18 @@ python -m http.server 8765 --bind 127.0.0.1
 Then open http://127.0.0.1:8765/. Opening `index.html` straight from the disk also works, but Steam's widget may
 stay empty there.
 
-## Publish on GitHub Pages
+## Publishing
 
-1. Create a repository on GitHub and push this folder to its `main` branch.
-2. In the repository: Settings → Pages → Source "Deploy from a branch", branch `main`, folder `/ (root)`, Save.
-3. A minute later the site is at `https://<account>.github.io/<repository>/`. Every push to `main` updates it.
+Every push to `main` of `devisv505/SpaceMiner-Web` updates the site a minute later (Settings → Pages: "Deploy from a
+branch", `main`, `/ (root)`, custom domain `spaceminergame.com`).
 
-All paths in the page are relative, so it works at that address, at `https://<account>.github.io/` (a repository
-named `<account>.github.io`) and on a domain of your own (Settings → Pages → Custom domain) without changes.
+The domain's DNS (at Hostinger) must hold only GitHub's records for the site: four A records for `@`
+(`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and a CNAME for `www` to
+`devisv505.github.io`. Any other A or AAAA record for `@`, such as the registrar's parking address, sends some visitors
+to the wrong server and keeps GitHub from issuing the HTTPS certificate.
 
-Sharing cards (Discord, X, Facebook) need full addresses: the `og:url` and `og:image` lines in `index.html` name
-`https://devisv505.github.io/SpaceMiner-Web/`. Change both if the site moves.
+All paths in the page are relative, so it also works under another address. Only the sharing cards (Discord, X,
+Facebook) need full addresses: the `og:url` and `og:image` lines in `index.html` name `https://spaceminergame.com/`.
 
 ## What to keep up to date
 
