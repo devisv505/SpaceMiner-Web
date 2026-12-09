@@ -72,9 +72,10 @@ h2 {
 .kicker {
   display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
   font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.24em;
-  text-transform: uppercase; color: var(--cyan);
+  line-height: 1.6; text-transform: uppercase; color: var(--cyan);
 }
 .kicker span { color: var(--gold); letter-spacing: 0.1em; }
+.kicker.mark::before { content: "■"; color: var(--gold); letter-spacing: 0.1em; } /* Kept out of a heading's text. */
 
 /* ---------------------------------------------------------------- buttons */
 .button {
@@ -184,8 +185,12 @@ h2 {
 .frame::after { right: -2px; bottom: -2px; border-left: 0; border-top: 0; }
 .feature.flip .frame::before, .feature.flip .frame::after { border-color: var(--gold); }
 
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
-.reveal.in { opacity: 1; transform: none; }
+/* Entrances, only when scripts run (index.html marks that): without them nothing may stay hidden. */
+.js .reveal {
+  opacity: 0; transform: translateY(26px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.js .reveal.in { opacity: 1; transform: none; }
 
 /* ---------------------------------------------------------------- screenshots */
 .shots { padding: 96px 0; background: linear-gradient(rgba(7, 22, 32, 0.9), rgba(7, 22, 32, 0.9)); border-block: 1px solid var(--line); }
@@ -226,6 +231,13 @@ h2 {
 .community .actions { margin-top: 0; }
 .foot { padding: 36px 0 48px; color: var(--dim); font-size: 14px; }
 .foot-small { margin-top: 6px; font-size: 12px; opacity: 0.75; }
+
+/* ---------------------------------------------------------------- the page for a wrong address (404.html) */
+.lost { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 48px 0; }
+.lost h1 {
+  color: var(--cream); font-size: clamp(34px, 6vw, 64px); font-weight: 700; line-height: 1.05; text-transform: uppercase;
+}
+.lost h1 + p { margin-top: 18px; max-width: 520px; color: var(--pale); }
 
 /* ---------------------------------------------------------------- viewer */
 .viewer {
@@ -293,7 +305,7 @@ html:has(.viewer[open]) { overflow: hidden; } /* The page behind stays where it 
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
   .chip-light { animation: none; }
   .button:hover, .shot-grid a:hover img { transform: none; }
 }

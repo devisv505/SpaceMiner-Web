@@ -6,6 +6,9 @@ in this folder is what gets served.
 ```
 index.html            the page
 CNAME                 the site's domain, for GitHub Pages (written by its settings page)
+robots.txt            lets every crawler in and names the sitemap
+sitemap.xml           the page, its screenshots and its trailer, for search engines
+404.html              shown for an address that does not exist
 assets/css/site.css   its look (the game's HUD colours and typefaces)
 assets/js/site.js     looping clips, the screenshot and trailer viewer, entrances
 assets/img            logo, screenshots, posters, icons, the sharing card
@@ -34,8 +37,23 @@ The domain's DNS (at Hostinger) must hold only GitHub's records for the site: fo
 `devisv505.github.io`. Any other A or AAAA record for `@`, such as the registrar's parking address, sends some visitors
 to the wrong server and keeps GitHub from issuing the HTTPS certificate.
 
-All paths in the page are relative, so it also works under another address. Only the sharing cards (Discord, X,
-Facebook) need full addresses: the `og:url` and `og:image` lines in `index.html` name `https://spaceminergame.com/`.
+All paths in the page are relative, so it also works under another address; `404.html` alone starts its paths at
+the site's root.
+
+## Search engines
+
+- `index.html` carries the title (about 50 to 60 characters), the description (under 160), the canonical address,
+  the sharing card and a `application/ld+json` block that describes the site, the studio and the game. When the
+  page's text or the game's state changes (Early Access starts, a price, new platforms), change that block with it:
+  it must say what the page says.
+- `sitemap.xml` lists the page with its screenshots and trailer. Set its `lastmod` to the day the content last
+  changed, and keep its picture list in step with the screenshots on the page.
+- Google learns of the sitemap from `robots.txt`, but it goes faster by hand, once: in Google Search Console add the
+  property `spaceminergame.com` (type "Domain", verified by a TXT record in the domain's DNS), then Sitemaps → enter
+  `sitemap.xml` → Submit, and URL inspection → `https://spaceminergame.com/` → Request indexing. Bing Webmaster Tools
+  can import the property from Search Console.
+- The site's address lives in `index.html` (canonical, `og:`, `twitter:`, the JSON block), `robots.txt` and
+  `sitemap.xml`. All of them change if the site moves.
 
 ## What to keep up to date
 

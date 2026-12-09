@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The site's one page, with its screenshots and trailer. Set lastmod to the day the page's content last changed. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://spaceminergame.com/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-laser-mining.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-hauling-ore.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-ship-workshop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-night-shift.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-miner-rig.jpg</image:loc></image:image>
+    <image:image><image:loc>https://spaceminergame.com/assets/img/shot-outpost.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://spaceminergame.com/assets/img/trailer.jpg</video:thumbnail_loc>
+      <video:title>Space Miner: Orbital Claim, the trailer</video:title>
+      <video:description>Mining, hauling and building in Earth's asteroid ring: the game's trailer.</video:description>
+      <video:content_loc>https://spaceminergame.com/assets/video/trailer.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-08T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

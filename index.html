@@ -3,20 +3,118 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Space Miner: Orbital Claim | A voxel space mining sim</title>
-    <meta name="description" content="Pilot a battered mining ship through Earth's asteroid ring. Cut ore from drifting rocks, sell your haul, upgrade your ship, claim new sectors and put rigs and drones to work. Free demo on Steam." />
+    <title>Space Miner: Orbital Claim | Voxel Space Mining Game</title>
+    <meta name="description" content="Pilot a battered mining ship through Earth's asteroid ring in this voxel space mining game. Cut ore, sell your haul, upgrade your ship. Free demo on Steam." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://spaceminergame.com/" />
     <meta name="theme-color" content="#03090e" />
-    <!-- Sharing cards need full addresses: change these two if the site moves (a domain of its own, say). -->
+    <!-- Search engines and sharing cards need full addresses: every https://spaceminergame.com/ below, in robots.txt and in
+         sitemap.xml changes if the site moves. -->
     <meta property="og:url" content="https://spaceminergame.com/" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Space Miner: Orbital Claim" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Space Miner: Orbital Claim" />
-    <meta property="og:description" content="A voxel space mining sim in Earth's asteroid ring. Free demo on Steam." />
+    <meta property="og:description" content="A voxel space mining game in Earth's asteroid ring. Free demo on Steam for Windows and Mac." />
     <meta property="og:image" content="https://spaceminergame.com/assets/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Space Miner: Orbital Claim: a mining ship cuts an asteroid above the Earth" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Space Miner: Orbital Claim" />
+    <meta name="twitter:description" content="A voxel space mining game in Earth's asteroid ring. Free demo on Steam for Windows and Mac." />
+    <meta name="twitter:image" content="https://spaceminergame.com/assets/img/og.jpg" />
+    <!-- What the page is, for search engines: the site, its studio and the game. Keep it true to the page's text. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://spaceminergame.com/#site",
+          "url": "https://spaceminergame.com/",
+          "name": "Space Miner: Orbital Claim",
+          "alternateName": [
+            "Space Miner",
+            "Space Miner Orbital Claim"
+          ],
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://spaceminergame.com/#studio"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://spaceminergame.com/#studio",
+          "name": "DEV505",
+          "url": "https://spaceminergame.com/",
+          "logo": "https://spaceminergame.com/assets/img/icon-180.png"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://spaceminergame.com/#game",
+          "name": "Space Miner: Orbital Claim",
+          "url": "https://spaceminergame.com/",
+          "description": "Pilot a battered mining ship through Earth's asteroid ring in this voxel space mining game. Cut ore, sell your haul, upgrade your ship. Free demo on Steam.",
+          "image": "https://spaceminergame.com/assets/img/og.jpg",
+          "screenshot": [
+            "https://spaceminergame.com/assets/img/shot-laser-mining.jpg",
+            "https://spaceminergame.com/assets/img/shot-hauling-ore.jpg",
+            "https://spaceminergame.com/assets/img/shot-ship-workshop.jpg",
+            "https://spaceminergame.com/assets/img/shot-night-shift.jpg",
+            "https://spaceminergame.com/assets/img/shot-miner-rig.jpg",
+            "https://spaceminergame.com/assets/img/shot-outpost.jpg"
+          ],
+          "genre": [
+            "Simulation",
+            "Space sim",
+            "Mining",
+            "Voxel"
+          ],
+          "gamePlatform": [
+            "PC",
+            "Mac"
+          ],
+          "operatingSystem": "Windows, macOS",
+          "applicationCategory": "Game",
+          "playMode": "https://schema.org/SinglePlayer",
+          "author": {
+            "@id": "https://spaceminergame.com/#studio"
+          },
+          "publisher": {
+            "@id": "https://spaceminergame.com/#studio"
+          },
+          "sameAs": [
+            "https://store.steampowered.com/app/5603970/Space_Miner_Orbital_Claim/"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "name": "Free demo on Steam",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://store.steampowered.com/app/5603970/Space_Miner_Orbital_Claim/"
+          },
+          "trailer": {
+            "@type": "VideoObject",
+            "name": "Space Miner: Orbital Claim, the trailer",
+            "description": "Mining, hauling and building in Earth's asteroid ring: the game's trailer.",
+            "thumbnailUrl": "https://spaceminergame.com/assets/img/trailer.jpg",
+            "contentUrl": "https://spaceminergame.com/assets/video/trailer.mp4",
+            "uploadDate": "2026-12-08T00:00:00+00:00",
+            "duration": "PT45S"
+          }
+        }
+      ]
+    }
+    </script>
+    <!-- Marks that scripts run, so the entrances hide nothing from a reader (or a crawler) without them. -->
+    <script>document.documentElement.className = "js";</script>
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png" />
     <link rel="apple-touch-icon" href="assets/img/icon-180.png" />
     <link rel="preload" href="assets/fonts/Oxanium-Variable.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="assets/img/hero.jpg" as="image" />
     <link rel="stylesheet" href="assets/css/site.css" />
   </head>
   <body>
@@ -45,17 +143,17 @@
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-body wrap">
           <p class="chip"><span class="chip-light" aria-hidden="true"></span>Free demo out now · Windows · Mac</p>
-          <h1 id="hero-title"><img class="hero-logo" src="assets/img/logo.png" width="960" height="540" alt="Space Miner: Orbital Claim" /></h1>
-          <p class="lede">Pilot a battered mining ship through Earth’s asteroid ring. Cut ore from drifting rocks, sell your haul, and upgrade your ship. Then claim new sectors and put mining rigs and hauler drones to work.</p>
+          <h1 id="hero-title"><img class="hero-logo" src="assets/img/logo.png" width="960" height="540" fetchpriority="high" alt="Space Miner: Orbital Claim" /></h1>
+          <p class="lede">Pilot a battered mining ship through Earth’s asteroid ring in this voxel space mining game. Cut ore from drifting rocks, sell your haul, and upgrade your ship. Then claim new sectors and put mining rigs and hauler drones to work.</p>
           <div class="actions">
             <a class="button gold" href="https://store.steampowered.com/app/5603970/Space_Miner_Orbital_Claim/" target="_blank" rel="noopener">Play the free demo <span class="button-note">on Steam</span></a>
             <a class="button line" href="https://store.steampowered.com/app/5603970/Space_Miner_Orbital_Claim/" target="_blank" rel="noopener">Wishlist the game</a>
             <button class="button ghost" type="button" data-trailer><span class="play" aria-hidden="true"></span>Watch the trailer</button>
           </div>
-          <p class="hint">Steam already installed? <a href="steam://install/5605420">Install the demo directly</a>.</p>
+          <p class="hint">Steam already installed? <a href="steam://install/5605420" rel="nofollow">Install the demo directly</a>.</p>
         </div>
         <ul class="facts wrap" aria-label="At a glance">
-          <li><span>Genre</span>Voxel space sim</li>
+          <li><span>Genre</span>Voxel space mining sim</li>
           <li><span>Players</span>Single-player</li>
           <li><span>Languages</span>17, English included</li>
           <li><span>Full game</span>Coming to Early Access</li>
@@ -63,7 +161,7 @@
       </section>
 
       <section class="story wrap" aria-labelledby="story-title">
-        <p class="kicker" id="story-title"><span aria-hidden="true">■</span> The ring</p>
+        <h2 class="kicker mark" id="story-title">Asteroid mining in Earth’s ring</h2>
         <div class="story-text">
           <p>Earth was running out of places to dig when a swarm of asteroids threatened the planet. The blast that saved us scattered the fragments into orbit, leaving a ring rich in the resources we’d nearly exhausted.</p>
           <p>You spent your last credits on a battered mining ship. From a terminal back on Earth, you guide it into the ring to stake your claim.</p>
@@ -139,8 +237,8 @@
 
       <section class="shots" id="screenshots" aria-labelledby="shots-title">
         <div class="wrap">
-          <p class="kicker"><span aria-hidden="true">■</span> From the game</p>
-          <h2 id="shots-title">Screenshots</h2>
+          <p class="kicker"><span aria-hidden="true">■</span> Gallery</p>
+          <h2 id="shots-title">Screenshots from the game</h2>
           <ul class="shot-grid">
             <li><a href="assets/img/shot-laser-mining.jpg" data-shot><img src="assets/img/shot-laser-mining-small.jpg" width="800" height="450" loading="lazy" alt="The ship's two lasers cut into an asteroid above the planet" /></a></li>
             <li><a href="assets/img/shot-hauling-ore.jpg" data-shot><img src="assets/img/shot-hauling-ore-small.jpg" width="800" height="450" loading="lazy" alt="The ship tows ore toward the space elevator's station" /></a></li>
